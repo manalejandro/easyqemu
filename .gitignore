@@ -1,0 +1,42 @@
+# EasyQEMU .gitignore
+
+# EasyQEMU data directory
+.easyqemu/
+
+# Test files
+test_*.qcow2
+test_*.raw
+test_*.vmdk
+test_*.vdi
+test_*.vhdx
+*.iso
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.so
+*.dylib
+
+# Archives
+*.tar.gz
+*.zip
+*.7z
